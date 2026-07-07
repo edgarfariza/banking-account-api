@@ -72,7 +72,7 @@ curl -X POST http://localhost:8080/api/v1/accounts \
 - **`@Transactional` en la transferencia**: si falla a mitad de proceso, Spring revierte los cambios en ambas cuentas.
 - **DTOs separados de la entidad**: para no acoplar el modelo de base de datos al contrato público de la API.
 
-## Pendiente (a propósito, para no salirme de alcance)
+## Pendiente
 
 - Migraciones con Flyway (ahora mismo uso `ddl-auto=update`, válido para portfolio pero no para producción)
 - Seguridad con Spring Security + JWT
